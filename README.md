@@ -212,7 +212,7 @@ class SoftwareEngineer {
 
 <!--START_SECTION:waka-->
 <div align="center">
-  <img src="assets/waka-stats.svg?v=542b1f2a" alt="WakaTime coding activity" width="720" />
+  <img src="assets/waka-stats.svg?v=fc984ca2" alt="WakaTime coding activity" width="720" />
 </div>
 <!--END_SECTION:waka-->
 
